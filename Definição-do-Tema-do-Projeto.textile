@@ -1,0 +1,16 @@
+Projeto de software (Alfaveículos) - Daniel Aloia Plastina (32063539) e Guilherme Shigueo Kumagae (32041111).
+
+Definimos o tema do projeto do semestre em torno de um sistema de locação de veículos, no nosso projeto visamos a ideia de facilitar o aluguel de um veículo com menos burocracia e menos demora, melhorando a demanda tanto para a empresa quanto para o contratante. 
+Os serviços se caracterizam por:
+- maior acessibilidade via aplicativo;
+- proximidade física-geográfica entre fornecedor e consumidor do serviço;
+- Face ID como segurança;
+- Dados pessoais no cadastro;
+Esse aplicativo tem a função de facilitar o uso de transporte privado aos clientes que não tem condições ou precisam de um transporte por conta de algum evento casual.
+Para melhor segurança será necessário um envio de foto da CNH para comprovar a capacidade de direção do cliente e foto do RG para comprovar e certificar o cliente que está utilizando o serviço.
+
+Plataforma Alfaveículos: 
+Quer achar um veículo adequado para usar durante aquela semana especial? Venha já para a Alfaveículos!
+
+A plataforma do Alfaveículos permite encontrar o serviço adequado para cada situação cotidiana, assim, ficaria a critério do locador escolher qual tipo de veículo se encaixa na sua necessidade, prazo e eficiência.
+ 
