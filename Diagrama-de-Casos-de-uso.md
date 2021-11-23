@@ -1,1 +1,1 @@
-![](https://medium.com/operacionalti/uml-diagrama-de-casos-de-uso-29f4358ce4d5)
+https://github.com/danielaloiap/Projeto-de-software/blob/main/Diagrama%20de%20Classes%20de%20Projetos.jpeg
