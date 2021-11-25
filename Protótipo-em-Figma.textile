@@ -1,4 +1,8 @@
 Protótipo em Figma do aplicativo do Alfaveículos.
 
+Nosso protótipo foi dividido em 3 partes:
+-Tela inicial (tela de abertura, tela de cadastro e de login)
+-Alugar (percorre os processos no aplicativo quando selecionar e efetuar a locação)
+-Área do Usuário (Seção da conta do usuário onde tem informações de cadastro e pedidos feitos e os não concluídos)
 
-https://www.figma.com/file/OLFiOk7re5jxF7VIpTqgGc/PROJETO-DE-SOFTWARE(ALFAVE%C3%8DCULOS)?node-id=5%3A30
+https://www.figma.com/file/OLFiOk7re5jxF7VIpTqgGc/PROJETO-DE-SOFTWARE(ALFAVE%C3%8DCULOS)?node-id=0%3A1
